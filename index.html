@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio of Phath Sopheakmeangkuol, a Telecom and Networking student focused on cybersecurity."
+    />
+    <title>Phath Sopheakmeangkuol | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="network-art" aria-hidden="true">
+          <svg class="network-graphic" viewBox="120 120 410 410" focusable="false">
+            <defs>
+              <linearGradient id="shield-glass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".82" />
+                <stop offset=".55" stop-color="#dce8f0" stop-opacity=".34" />
+                <stop offset="1" stop-color="#b6c8d5" stop-opacity=".22" />
+              </radialGradient>
+              <linearGradient id="network-lines" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#c8d6df" stop-opacity=".52" />
+                <stop offset=".5" stop-color="#91adbf" stop-opacity=".8" />
+                <stop offset="1" stop-color="#cbd7de" stop-opacity=".54" />
+              </linearGradient>
+            </defs>
+            <g class="network-icons" fill="none" stroke="#94adbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <g class="device-link router-link">
+                <path id="router-connection" class="connection" d="M198 170 255 274">
+                  <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M198 170 255 274;M198 164 255 274;M198 170 255 274;M198 175 255 274;M198 170 255 274" />
+                </path>
+                <g class="device-icon">
+                  <animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite" values="0 0;0 -6;0 0;0 5;0 0" />
+                  <g transform="translate(126 137)">
+                    <rect x="0" y="12" width="72" height="42" rx="7" fill="#fafaf8" fill-opacity=".72" />
+                    <path d="M12 12 20 1h32l8 11M18 29h36M22 42h4m9 0h4m9 0h4" />
+                    <circle cx="13" cy="42" r="2" fill="#94adbd" stroke="none" />
+                  </g>
+                </g>
+              </g>
+              <g class="device-link switch-link">
+                <path id="switch-connection" class="connection" d="M206 319 255 319">
+                  <animate attributeName="d" dur="9.5s" begin="-2s" repeatCount="indefinite" values="M206 319 255 319;M206 313 255 319;M206 319 255 319;M206 324 255 319;M206 319 255 319" />
+                </path>
+                <g class="device-icon">
+                  <animateTransform attributeName="transform" type="translate" dur="9.5s" begin="-2s" repeatCount="indefinite" values="0 0;0 -6;0 0;0 5;0 0" />
+                  <g transform="translate(126 295)">
+                    <rect x="0" y="0" width="80" height="48" rx="7" fill="#fafaf8" fill-opacity=".72" />
+                    <path d="M0 16h80M14 9h2m8 0h2m8 0h2M16 32h6m8 0h6m8 0h6m8 0h6" />
+                    <circle cx="67" cy="9" r="2" fill="#94adbd" stroke="none" />
+                  </g>
+                </g>
+              </g>
+              <g class="device-link server-link">
+                <path id="server-connection" class="connection" d="M453 171 385 274">
+                  <animate attributeName="d" dur="10.5s" begin="-4s" repeatCount="indefinite" values="M453 171 385 274;M453 165 385 274;M453 171 385 274;M453 176 385 274;M453 171 385 274" />
+                </path>
+                <g class="device-icon">
+                  <animateTransform attributeName="transform" type="translate" dur="10.5s" begin="-4s" repeatCount="indefinite" values="0 0;0 -6;0 0;0 5;0 0" />
+                  <g transform="translate(453 137)">
+                    <rect x="0" y="0" width="62" height="68" rx="7" fill="#fafaf8" fill-opacity=".72" />
+                    <path d="M0 22h62M0 45h62M13 11h2m8 0h2m-12 22h2m8 0h2m-12 22h2m8 0h2" />
+                    <circle cx="49" cy="11" r="2" fill="#94adbd" stroke="none" />
+                    <circle cx="49" cy="34" r="2" fill="#94adbd" stroke="none" />
+                    <circle cx="49" cy="57" r="2" fill="#94adbd" stroke="none" />
+                  </g>
+                </g>
+              </g>
+              <g class="device-link laptop-link">
+                <path id="laptop-connection" class="connection" d="M427 351 385 328">
+                  <animate attributeName="d" dur="8.8s" begin="-1s" repeatCount="indefinite" values="M427 351 385 328;M427 345 385 328;M427 351 385 328;M427 356 385 328;M427 351 385 328" />
+                </path>
+                <g class="device-icon">
+                  <animateTransform attributeName="transform" type="translate" dur="8.8s" begin="-1s" repeatCount="indefinite" values="0 0;0 -6;0 0;0 5;0 0" />
+                  <g transform="translate(435 327)">
+                    <rect x="0" y="0" width="78" height="49" rx="6" fill="#fafaf8" fill-opacity=".72" />
+                    <path d="M-8 56h94l-9-7H1z" fill="#fafaf8" fill-opacity=".72" />
+                    <path d="M12 12h54v25H12z" stroke-opacity=".58" />
+                  </g>
+                </g>
+              </g>
+              <g class="device-link cloud-link">
+                <path id="cloud-connection" class="connection" d="M320 435 320 412">
+                  <animate attributeName="d" dur="11s" begin="-5s" repeatCount="indefinite" values="M320 435 320 412;M320 429 320 412;M320 435 320 412;M320 440 320 412;M320 435 320 412" />
+                </path>
+                <g class="device-icon">
+                  <animateTransform attributeName="transform" type="translate" dur="11s" begin="-5s" repeatCount="indefinite" values="0 0;0 -6;0 0;0 5;0 0" />
+                  <g transform="translate(279 454)">
+                    <path d="M12 38h57a19 19 0 0 0 1-38 27 27 0 0 0-51 8A16 16 0 0 0 12 38Z" fill="#fafaf8" fill-opacity=".72" />
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g class="shield">
+              <path class="shield-shell" d="M320 224 385 249v52c0 52-28 91-65 112-37-21-65-60-65-112v-52z" fill="url(#shield-glass)" stroke="#8fa9bb" stroke-opacity=".8" stroke-width="2" />
+              <path d="M282 267 320 252l38 15v34c0 34-17 60-38 74-21-14-38-40-38-74z" fill="none" stroke="#ffffff" stroke-opacity=".76" stroke-width="1.5" />
+              <g class="lock" fill="none" stroke="#849eaf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="301" y="302" width="38" height="31" rx="5" fill="#ffffff" fill-opacity=".56" />
+                <path d="M309 302v-9a11 11 0 0 1 22 0v9" />
+                <circle cx="320" cy="316" r="2.5" fill="#849eaf" stroke="none" />
+                <path d="M320 319v6" stroke-width="2" />
+              </g>
+            </g>
+            <g class="network-packets">
+              <circle class="packet-still" cx="225" cy="220" r="3" />
+              <circle class="packet-still" cx="230" cy="319" r="3" />
+              <circle class="packet-still" cx="420" cy="221" r="3" />
+              <circle class="packet-still" cx="406" cy="340" r="3" />
+              <circle class="packet-still" cx="320" cy="432" r="3" />
+              <circle class="packet-motion" r="3">
+                <animateMotion dur="7.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.82;1" calcMode="linear"><mpath href="#router-connection" /></animateMotion>
+                <animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values="0;.72;.72;0" keyTimes="0;.08;.82;1" />
+              </circle>
+              <circle class="packet-motion" r="3">
+                <animateMotion dur="8.5s" begin="-3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.82;1" calcMode="linear"><mpath href="#switch-connection" /></animateMotion>
+                <animate attributeName="opacity" dur="8.5s" begin="-3s" repeatCount="indefinite" values="0;.72;.72;0" keyTimes="0;.08;.82;1" />
+              </circle>
+              <circle class="packet-motion" r="3">
+                <animateMotion dur="9s" begin="-5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.82;1" calcMode="linear"><mpath href="#server-connection" /></animateMotion>
+                <animate attributeName="opacity" dur="9s" begin="-5s" repeatCount="indefinite" values="0;.72;.72;0" keyTimes="0;.08;.82;1" />
+              </circle>
+              <circle class="packet-motion" r="3">
+                <animateMotion dur="8s" begin="-1.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.82;1" calcMode="linear"><mpath href="#laptop-connection" /></animateMotion>
+                <animate attributeName="opacity" dur="8s" begin="-1.5s" repeatCount="indefinite" values="0;.72;.72;0" keyTimes="0;.08;.82;1" />
+              </circle>
+              <circle class="packet-motion" r="3">
+                <animateMotion dur="9.5s" begin="-4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.82;1" calcMode="linear"><mpath href="#cloud-connection" /></animateMotion>
+                <animate attributeName="opacity" dur="9.5s" begin="-4s" repeatCount="indefinite" values="0;.72;.72;0" keyTimes="0;.08;.82;1" />
+              </circle>
+              <circle class="packet-blocked" r="3">
+                <animateMotion dur="13s" begin="2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.72;1" calcMode="linear"><mpath href="#router-connection" /></animateMotion>
+                <animate attributeName="opacity" dur="13s" begin="2s" repeatCount="indefinite" values="0;.8;.8;0" keyTimes="0;.12;.72;1" />
+              </circle>
+              <circle class="packet-blocked-still" cx="255" cy="274" r="3" />
+            </g>
+          </svg>
+        </div>
+        <div class="hero-copy">
+          <h1 id="hero-title" aria-label="Phath Sopheakmeangkuol">
+            <span id="typed-name" aria-hidden="true">Phath Sopheakmeangkuol</span>
+            <span class="typewriter-cursor" aria-hidden="true"></span>
+          </h1>
+        </div>
+        <div class="hero-info">
+          <p class="hero-summary">
+            Second-year Telecom &amp; Networking student specializing in Cyber
+            Security at CADT, Phnom Penh. Working toward network security
+            engineering, with an interest in cloud security.
+          </p>
+          <article class="terminal-card" aria-label="Profile summary">
+            <div class="terminal-output">
+              <div class="terminal-line terminal-prompt">$ whoami</div>
+              <div class="terminal-line">Phath Sopheakmeangkuol</div>
+              <div class="terminal-line terminal-prompt">$ focus</div>
+              <div class="terminal-line">
+                <span class="terminal-item">Networking ·</span>
+                <span class="terminal-item">Cyber Security </span>
+              </div>
+              <div class="terminal-line terminal-prompt">$ learning</div>
+              <div class="terminal-line">
+                <span class="terminal-item">Cryptography ·</span>
+                <span class="terminal-item">Python </span>
+                <br>
+                <span class="terminal-item">DBMS ·</span>
+                <span class="terminal-item">CTF </span>
+                <br>
+                <span class="terminal-item">Cloud Computing </span>
+              </div>
+            </div>
+          </article>
+          <div class="hero-bottom">
+            <a class="hero-cta" href="#projects">
+              View my work
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="section-content about-content">
+          <img
+            class="portrait"
+            src="assets/portrait.jpg"
+            alt="Portrait of Phath Sopheakmeangkuol"
+            width="662"
+            height="1280"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="about-copy">
+            <p>
+              I’m a second-year student in Telecom and Networking, specializing
+              in Cyber Security at Cambodia Academy of Digital Technology (CADT)
+              in Phnom Penh.
+            </p>
+            <p>
+              I’m focused on building my foundation in networking and security as
+              I work toward becoming a Network Security Engineer, and later a
+              Cyber Security Engineer. I’m also curious about Cloud Security.
+            </p>
+            <p>
+              This portfolio brings together projects and certifications from my
+              learning journey.
+            </p>
+          </div>
+        </div>
+        <div class="education-block" aria-labelledby="education-title">
+          <h3 class="education-title" id="education-title">
+            Education &amp; Achievements
+          </h3>
+          <div class="education-grid">
+            <article class="project-card education-card">
+              <h3>BacII: Grade A</h3>
+              <p>High school graduation, 2024</p>
+              <img
+                class="education-image"
+                src="assets/achievements/bacii-grade-record.png"
+                alt="BacII grade record"
+                width="524"
+                height="351"
+                loading="lazy"
+                decoding="async"
+              />
+            </article>
+            <article class="project-card education-card">
+              <h3>First-Year GPA: 3.85</h3>
+              <p>
+                Telecom and Networking (Cyber Security), Cambodia Academy of
+                Digital Technology (CADT)
+              </p>
+              <img
+                class="education-image"
+                src="assets/achievements/first-year-gpa.png"
+                alt="Year 1 GPA performance showing 3.85"
+                width="1051"
+                height="277"
+                loading="lazy"
+                decoding="async"
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">What I’m learning</p>
+          <h2 id="skills-title">Skills</h2>
+        </div>
+        <div class="section-content skill-grid">
+          <article class="skill-group">
+            <h3>Networking</h3>
+            <p>
+              Switching, Routing, Wireless Essentials, TCP/IP, VLANs, OSI Model,
+              Protocols, STP, PVST, IDS/IPS, Firewalls
+            </p>
+          </article>
+          <article class="skill-group">
+            <h3>Programming</h3>
+            <p>C, Python, Bash</p>
+          </article>
+          <article class="skill-group">
+            <h3>Operating Systems</h3>
+            <p>Windows, Linux</p>
+          </article>
+          <article class="skill-group">
+            <h3>Security &amp; Databases</h3>
+            <p>Cybersecurity Fundamentals, PostgreSQL</p>
+          </article>
+          <article class="skill-group">
+            <h3>Strengths</h3>
+            <p>Curiosity, Adaptation, Strong mindset, Collaboration</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <div class="section-content project-grid">
+          <article class="project-card">
+            <h3>Network_Security_Management_Simulation</h3>
+            <p>
+              Final project for Algorithm and Computational Thinking, Year 1
+              Term 2. Built with C.
+            </p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/Network_Security_Management_Simulation" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>Store_Mangement_System</h3>
+            <p>My first Python project.</p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/Store_Mangement_System" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>Meangkuol_Garage_Management_OOP</h3>
+            <p>My first object-oriented programming project in Python.</p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/Meangkuol_Garage_Management_OOP" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>Cryptography_FromZero</h3>
+            <p>
+              A summary of core cryptography concepts: encryption and
+              decryption, hash functions, keys, digital signatures, SSL/TLS,
+              symmetric and asymmetric encryption, and PKI.
+            </p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/Cryptography_FromZero" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>Flet_Calculator_App</h3>
+            <p>Calculator app project.</p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/Flet_Calculator_App" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>OOP_Python</h3>
+            <p>
+              Twenty Python object-oriented programming exercises on classes
+              and objects.
+            </p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/OOP_Python" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>PromptAI</h3>
+            <p>
+              A web app for learning and practicing prompt engineering, with
+              lessons, challenges, an AI prompt optimizer, and locally stored
+              progress.
+            </p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/PromptAI" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card">
+            <h3>Routing_Switching_and_Wireless_Essential_PecketTracer</h3>
+            <p>
+              A consolidated summary of eighteen Cisco Packet Tracer and
+              Physical Mode networking labs documented in
+              Labs_Full_Questions_and_Commands.docx. Topics include basic
+              switch and router setup, SSH security, IPv4/IPv6 verification,
+              VLAN broadcast domains, VLAN port and voice configuration,
+              802.1Q trunking, Dynamic Trunking Protocol (DTP),
+              router-on-a-stick, Layer 3 switching, and inter-VLAN routing
+              troubleshooting.
+            </p>
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen/Routing_Switching_and_Wireless_Essential_PecketTracer" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="content-section"
+        id="certifications"
+        aria-labelledby="certifications-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">Courses &amp; credentials</p>
+          <h2 id="certifications-title">Certifications</h2>
+        </div>
+        <div class="section-content certificate-grid">
+          <figure class="certificate-card">
+            <a href="assets/certificates/cisco-introduction-to-cybersecurity.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/cisco-introduction-to-cybersecurity.png" alt="Cisco Introduction to Cybersecurity certificate" width="1291" height="874" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Cisco Introduction to Cybersecurity</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/google-cybersecurity-professional.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/google-cybersecurity-professional.png" alt="Google Cybersecurity Professional Certificate" width="1287" height="994" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Google Cybersecurity Professional Certificate</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/introduction-computers-operating-systems-security.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/introduction-computers-operating-systems-security.png" alt="Introduction to Computers and Operating Systems and Security certificate" width="1287" height="994" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Introduction to Computers and Operating Systems and Security</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/introduction-networking-cloud-computing.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/introduction-networking-cloud-computing.png" alt="Introduction to Networking and Cloud Computing certificate" width="1287" height="994" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Introduction to Networking and Cloud Computing</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/python-essentials-1.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/python-essentials-1.png" alt="Python Essentials 1 certificate" width="1291" height="874" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Python Essentials 1</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/certified-cyber-security-analyst-c3sa.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/certified-cyber-security-analyst-c3sa.png" alt="Certified Cyber Security Analyst (C3SA) certificate" width="1286" height="909" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Certified Cyber Security Analyst (C3SA)</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/certified-blue-team-fundamentals.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/certified-blue-team-fundamentals.png" alt="Certified Blue Team Fundamentals certificate" width="1280" height="905" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Certified Blue Team Fundamentals</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/opswat-cybersecurity-fundamentals-associate.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/opswat-cybersecurity-fundamentals-associate.png" alt="OPSWAT Cybersecurity Fundamentals Associate certificate" width="1125" height="888" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>OPSWAT Cybersecurity Fundamentals Associate</figcaption>
+          </figure>
+          <figure class="certificate-card">
+            <a href="assets/certificates/certified-network-security-fundamentals-cnsf.png" target="_blank" rel="noopener noreferrer">
+              <img src="assets/certificates/certified-network-security-fundamentals-cnsf.png" alt="Certified Network Security Fundamentals certificate" width="1287" height="994" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Certified Network Security Fundamentals (CNSF)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Let’s connect</p>
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <div class="section-content contact-content">
+          <p>
+            For internship opportunities, questions, or collaboration, feel
+            free to reach out.
+          </p>
+          <a class="button button-primary" href="mailto:phathsopheakmeangkuol2007@gmail.com">
+            Email me
+          </a>
+          <div class="contact-links">
+            <a href="https://github.com/phathsopheakmeangkuol2007-netizen" target="_blank" rel="noopener noreferrer">
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/phath-sopheakmeangkuol-97058b3ab" target="_blank" rel="noopener noreferrer">
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Phath Sopheakmeangkuol</p>
+      <a href="#home">Back to top ↑</a>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
